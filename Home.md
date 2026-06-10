@@ -8,7 +8,7 @@ O FinSight é uma aplicação web onde você cadastra carteiras, lança receitas
 
 | Página | O que tem lá |
 |--------|--------------|
-| [Sobre o projeto](wiki-sobre-o-projeto.md) | O problema que motivou o FinSight, contexto acadêmico e objetivos |
+| [Sobre o projeto](Sobre o projeto) | O problema que motivou o FinSight, contexto acadêmico e objetivos |
 | [Funcionalidades](wiki-funcionalidades.md) | Cada tela do app, o que faz e como o usuário interage |
 | [Tecnologias](wiki-tecnologias.md) | Stack usada e o porquê de cada escolha |
 | [Arquitetura](wiki-arquitetura.md) | Estrutura de pastas, navegação e padrões de código |
