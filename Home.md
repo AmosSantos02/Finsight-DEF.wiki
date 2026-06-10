@@ -29,4 +29,3 @@ O FinSight é uma aplicação web onde você cadastra carteiras, lança receitas
 | Instituição | SENAI |
 | Curso | Análise e Desenvolvimento de Sistemas (ADS) |
 | Disciplina | Projeto Integrador |
-| Competição | SAGA SENAI de Inovação |
