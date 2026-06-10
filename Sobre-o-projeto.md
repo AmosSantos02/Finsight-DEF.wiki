@@ -22,10 +22,6 @@ O FinSight ataca isso de forma direta.
 * Destaca as transações pendentes, que são os lançamentos ainda não efetivados, ajudando a não perder conta de vista.
 * Permite definir metas de poupança pra dar um objetivo concreto ao dinheiro guardado.
 
-## Contexto acadêmico
-
-O FinSight foi desenvolvido na disciplina de Projeto Integrador do curso de Análise e Desenvolvimento de Sistemas (ADS) do SENAI.
-
 ## Objetivos do sistema
 
 Olhando pra o que o código realmente entrega, os objetivos do FinSight são esses.
