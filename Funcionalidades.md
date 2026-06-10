@@ -1,5 +1,3 @@
-# Funcionalidades
-
 Cada arquivo dentro de `pages/` é uma tela do app. Abaixo, o que cada uma faz, seus principais elementos e como o usuário interage com ela.
 
 > Observação honesta: algumas telas têm modais que ainda são **visuais** (formulário montado, mas sem lógica de salvar conectada ao banco). Esses casos estão marcados como "estático" para não passar a ideia errada do que está pronto.
